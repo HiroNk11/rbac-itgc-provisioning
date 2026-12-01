@@ -1,5 +1,7 @@
 # Hito 1 — recepción de solicitudes y auditoría, .NET 10
 
+[English](README.en.md) · [Español](README.md)
+
 Solución compilable con Domain → Application → Api. El adaptador en memoria está en Api/Storage para no añadir un cuarto proyecto al MVP. Domain no depende de ASP.NET Core. No hay paquetes NuGet externos.
 
 En el espacio de trabajo recibido solo se encontró el prototipo anterior Rbac.Core; las implementaciones aquí incluidas de SystemRole, SodPolicyValidator y ProvisioningRequest son referencias completas. Al integrar con tus proyectos, conservar una sola definición de cada tipo y ajustar las firmas del handler y del almacén a las existentes.
